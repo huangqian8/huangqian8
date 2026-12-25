@@ -16,4 +16,4 @@ MikroTik RouterOS · OpenWrt · 智能家居 · AI Agent / 自动化
 
 ## Star 走势
 
-[![Star History](https://api.star-history.com/svg?repos=huangqian8/SwitchScript,huangqian8/Cloud-N1-OpenWrt&type=Date)](https://star-history.com/#huangqian8/SwitchScript&huangqian8/Cloud-N1-OpenWrt&Date)
+<a href="https://star-history.com/#huangqian8/SwitchScript&huangqian8/Cloud-N1-OpenWrt&Date"><img src="https://api.star-history.com/svg?repos=huangqian8/SwitchScript,huangqian8/Cloud-N1-OpenWrt&type=Date" alt="Star History Chart" width="70%" /></a>
